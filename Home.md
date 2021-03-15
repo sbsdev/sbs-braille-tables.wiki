@@ -5,4 +5,4 @@
 
 # Meeting Minutes
 
-- [Meeting re SBS Braille tables](MeetingMinutes-2021-01-19.md)
+- [Meeting re SBS Braille tables](MeetingMinutes-2021-01-19)
